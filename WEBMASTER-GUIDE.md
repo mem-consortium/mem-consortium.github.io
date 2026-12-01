@@ -38,6 +38,13 @@ Open Claude Code in this project folder and ask in plain English. Examples:
 | Publish changes | "Commit and push my changes so the live site updates" |
 | Undo a mistake | "The last change broke something — revert it" |
 
+**Registration links rule:** only upcoming seminars and events show a
+registration (e.g. Zoom) link. Once an event's date has passed, its
+registration link is removed — the rest of the entry (speaker, paper,
+discussant) stays. Claude applies this automatically whenever it edits the
+Seminars page or other event listings; you can also ask "remove registration
+links from past events".
+
 To **preview before publishing**, ask Claude to open the page locally, or just
 double-click any `.html` file in `docs/` to view it in your browser.
 

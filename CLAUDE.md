@@ -73,6 +73,9 @@ manual. Two consequences for you:
   can carry its full agenda in a collapsed `<details class="program">` block
   (`.agenda` / `.slot` markup) inside its `.event` entry; the 2026 conference
   is the working example.
+- Registration links (Zoom etc.) appear only on upcoming events. Whenever you
+  edit `seminars.html` or any event listing, remove the registration link from
+  every event whose date has passed (keep the rest of the entry). Owner's rule.
 - The Sign Up page embeds a Google Form (responses → Google Sheet = member
   database), owned by `mem.consortium@gmail.com`. The embed URL is the only
   integration point.
